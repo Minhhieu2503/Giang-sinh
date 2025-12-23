@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Old versions (optional - bạn có thể xóa dòng này nếu muốn giữ lại)
+# index ver1.0.html
+
+
+
